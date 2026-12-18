@@ -17,6 +17,10 @@ My hobby's mostly ~~GOON~~....i mean...gaming...smth like that...what u expected
 | Listen to JP Music | 🎵 |
 | Watch some IT things | 💻 |
 
+My code language skills
+
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,py,java)](https://skillicons.dev)
+
 Contact me:
 
 [![Discord](https://img.shields.io/badge/Discord-Click-5865F2?logo=discord&logoColor=white)](https://discordapp.com/users/631700482355757056)
