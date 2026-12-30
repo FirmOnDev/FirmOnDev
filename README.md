@@ -25,6 +25,10 @@ Tools
 
 ![Tools](https://skillicons.dev/icons?i=vscode,git,github,powershell,vercel,gcp,ps,pycharm)
 
+OS
+
+![OS](https://skillicons.dev/icons?i=windows,ubuntu,arch,) 
+
 Contact me:
 
 [![Discord](https://img.shields.io/badge/Discord-Click-5865F2?logo=discord&logoColor=white)](https://discordapp.com/users/631700482355757056) [![Instagram](https://img.shields.io/badge/Instagram-Follow-C13584?logo=instagram&logoColor=white)](https://www.instagram.com/_justfirm_/) [![Steam](https://img.shields.io/badge/Steam-Add-000000?logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561199109616758)
