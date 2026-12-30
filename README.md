@@ -27,7 +27,10 @@ Tools
 
 OS
 
-![OS](https://skillicons.dev/icons?i=windows,ubuntu,arch,) 
+<p>
+  <img src="https://skillicons.dev/icons?i=windows,ubuntu" height="48" alt="Windows, Ubuntu" />
+  <img src="https://skills.syvixor.com/api/icons?i=cachyos" height="48" alt="CachyOS" />
+</p>
 
 Contact me:
 
